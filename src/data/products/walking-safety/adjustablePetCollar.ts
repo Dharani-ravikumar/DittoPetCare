@@ -82,22 +82,22 @@ export const adjustablePetCollar = {
          {
           name: "Blue",
           value: "#4A90D9",
-          image: "/images/products/walking-safety/collars/pr/prbl.png",
+          image: "/images/products/walking-safety/collars/Pr/prbl.png",
         },
         {
           name: "Pink",
           value: "#F4A6B8",
-          image: "/images/products/walking-safety/collars/pr/prp.png",
+          image: "/images/products/walking-safety/collars/Pr/prp.png",
         },
         {
           name: "Brown",
           value: "#8B5E3C",
-          image: "/images/products/walking-safety/collars/pr/prbr.png",
+          image: "/images/products/walking-safety/collars/Pr/prbr.png",
         },
         {
           name: "Green",
           value: "#4C9B70",
-          image: "/images/products/walking-safety/collars/pr/prg.png",
+          image: "/images/products/walking-safety/collars/Pr/prg.png",
         },
        
       ],
