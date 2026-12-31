@@ -741,8 +741,14 @@ export default function ProductCategoryClient({ category }) {
 
                     const isAdded = addedProduct === key;
 
+                    const detailsParams = new URLSearchParams({
+                      model: String(model.id),
+                    });
+                    if (selectedColor) {
+                      detailsParams.set("color", selectedColor.name);
+                    }
                     const detailsLink =
-                      `/product/${product.slug}?model=${model.id}`;
+                      `/product/${product.slug}?${detailsParams.toString()}`;
 
                     return (
                       <div

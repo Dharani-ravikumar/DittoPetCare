@@ -20,9 +20,9 @@ import {
   Package,
 } from "lucide-react";
 
-export default function ProductDetailsClient({ slug, modelId }) {
+export default function ProductDetailsClient({ slug, modelId, colorName }) {
   const [selectedModelId, setSelectedModelId] = useState(modelId ?? null);
-  const [selectedColorName, setSelectedColorName] = useState("");
+  const [selectedColorName, setSelectedColorName] = useState(colorName ?? "");
   const [quantity, setQuantity] = useState(1);
   const [wishlist, setWishlist] = useState([]);
   const [added, setAdded] = useState(false);
